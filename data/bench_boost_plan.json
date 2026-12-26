@@ -1,1 +1,1 @@
-null
+{"bench_players": [{"id": 572, "name": "Tzolakis", "team": "HUL", "pos": "GKP"}, {"id": 346, "name": "Calvert-Lewin", "team": "LEE", "pos": "FWD"}, {"id": 330, "name": "Bogle", "team": "LEE", "pos": "DEF"}, {"id": 449, "name": "Hall", "team": "NEW", "pos": "DEF"}], "by_gameweek": [{"gw": 18, "projected_bench_points": 19.6}, {"gw": 21, "projected_bench_points": 18.8}, {"gw": 19, "projected_bench_points": 17.9}, {"gw": 20, "projected_bench_points": 17.0}, {"gw": 17, "projected_bench_points": 16.4}], "best_gw": 18}
